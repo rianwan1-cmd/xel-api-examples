@@ -1,0 +1,31 @@
+{
+  "tested_on": "2026-11-06",
+  "provider": "XEL",
+  "group": "default",
+  "endpoint": "POST /v1/images/generations",
+  "parameters": {
+    "model": "wan2.7-image-pro",
+    "prompt": "A continuous panoramic landscape photograph of an alpine lake at sunrise, forest on the left, mountains in the center and a wooden pier on the right. Wide horizontal composition, no text.",
+    "n": 1,
+    "size": "3072x384"
+  },
+  "http_status": 200,
+  "api_response_seconds": 29.49,
+  "output": {
+    "format": "PNG",
+    "width": 3072,
+    "height": 384,
+    "bytes": 2315357,
+    "sha256": "dc5ddc7d9bc9c4e0d4d2222b39d0fe59e41270182a06a185675bc575a8c1e927"
+  },
+  "billing": {
+    "debited_quota": 17123,
+    "quota_per_usd": 500000,
+    "usd": "0.034246"
+  },
+  "latest_retest": {
+    "tested_on": "2026-12-02",
+    "http_status": 403,
+    "outcome": "上游拒绝模型访问，本次未生成图片。"
+  }
+}
